@@ -1,0 +1,5 @@
+{
+  "name": "PromptHunter AI",
+  "description": "Ứng dụng tự động tìm kiếm, phân loại và cập nhật Prompt AI hàng ngày. Tích hợp công cụ tạo ảnh và video.",
+  "requestFramePermissions": []
+}
